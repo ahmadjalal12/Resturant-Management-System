@@ -1,13 +1,16 @@
 import React from "react";
+import { FcGoogle } from "react-icons/fc";
+import { IoLogoApple } from "react-icons/io5";
+
 
 export default function Signup() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-r from-green-900 to-green-700 text-white">
+    <div className="min-h-screen flex items-center justify-center bg-[#0f1c13] text-white">
       
-      <div className="grid grid-cols-1 md:grid-cols-2 w-full max-w-6xl">
-        
+      <div className="flex flex-col md:flex-row w-full max-w-6xl">
+
         {/* Left Section */}
-        <div className="flex items-center px-10 bg-[#0f3f32]/40">
+        <div className="flex items-center px-10 flex-1 h-[600px]">
           <h1 className="text-4xl md:text-5xl font-light leading-relaxed text-gray-200">
             Welcome.<br />
             Start your journey<br />
@@ -18,8 +21,8 @@ export default function Signup() {
         </div>
 
         {/* Right Section */}
-        <div className="flex justify-center items-center">
-          <div className="bg-[#0f2f28] backdrop-blur-md border border-green-400 rounded-xl p-8 w-[360px]">
+        <div className="flex justify-center items-center flex-1 h-[600px] bg-[#162c1d]">
+          <div className="backdrop-blur-md border border-green-400 rounded-xl p-8 w-[360px]">
             
             <h2 className="text-xl font-semibold mb-6 text-white">
               Create an account
@@ -52,12 +55,12 @@ export default function Signup() {
 
             {/* Google */}
             <button className="w-full bg-white text-black py-2 rounded-md mb-3 flex items-center justify-center gap-2">
-              Continue with Google
+             <FcGoogle className="text-[20px]"/>  Continue with Google
             </button>
 
             {/* iOS */}
             <button className="w-full bg-white text-black py-2 rounded-md mb-4 flex items-center justify-center gap-2">
-              Continue with iOS
+           < IoLogoApple className="text-[19px]" />   Continue with iOS
             </button>
 
             <p className="text-sm text-gray-300 text-center">
