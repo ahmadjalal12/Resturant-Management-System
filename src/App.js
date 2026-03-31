@@ -17,6 +17,7 @@ import StationDashboard from './components/StationDashboard';
 import POSDashboard from './components/AdminOverview';
 import OrderHistory from './components/OrderHistory';
 import NotificationCenter from './notificationCenter';
+import Setting from './notification';
 
 
 function App() {
@@ -37,6 +38,7 @@ function App() {
            <Route path="/pos" element={<POSDashboard />} />
            <Route path="/history" element={<OrderHistory />} />
            <Route path="/notification" element={<NotificationCenter />} />
+           <Route path="/setting" element={<Setting />} />
         </Routes>
       </BrowserRouter>
     </>
