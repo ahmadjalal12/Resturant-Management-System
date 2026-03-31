@@ -8,6 +8,15 @@ import Createaccount from './components/Createaccount';
 import Forgot from './components/forgot';
 import Verifycode from './components/verify';
 import SetPassword from './components/Setpassword';
+import Dashboard from './components/Dashboard';
+// import BURGER from './components/FOOD';
+// import Food from './components/FOOD';
+import CreateOrder from './components/CreateOrder';
+import Kitchen from './components/KitchenDisplay';
+import StationDashboard from './components/StationDashboard';
+import POSDashboard from './components/AdminOverview';
+import OrderHistory from './components/OrderHistory';
+import NotificationCenter from './notificationCenter';
 
 
 function App() {
@@ -21,6 +30,13 @@ function App() {
            <Route path="/forgot" element={<Forgot />} />
            <Route path="/verify" element={<Verifycode />} />
            <Route path="/setpassword" element={<SetPassword />} />
+           <Route path="/dash" element={<Dashboard />} />
+           <Route path="/order" element={<CreateOrder />} />
+           <Route path="/kitchen" element={<Kitchen />} />
+           <Route path="/station" element={<StationDashboard />} />
+           <Route path="/pos" element={<POSDashboard />} />
+           <Route path="/history" element={<OrderHistory />} />
+           <Route path="/notification" element={<NotificationCenter />} />
         </Routes>
       </BrowserRouter>
     </>
